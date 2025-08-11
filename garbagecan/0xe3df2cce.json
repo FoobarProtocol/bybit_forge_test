@@ -1,0 +1,135 @@
+{
+  "detail": "ok",
+  "result": {
+    "stats": {
+      "query": "SELECT T.BLOCK_NUMBER, T.BLOCK_TIMESTAMP, T.TX_HASH, C.CALL_DATA, C.CALL_PATH, C.CALL_DEPTH, C.CALL_TYPE, C.FROM_ADDRESS, C.TO_ADDRESS, C.FUNCTION_SIGNATURE, C.FUNCTION_NAME, C.ARGUMENTS, C.OUTPUTS, C.CALL_VALUE, C.GAS_USED, C.REVERTED, E.EVENT_NAME, E.EVENT_SIGNATURE, E.PARAMETERS, E.EVENT_TOPICS, E.LOG_DATA, E.RAW_PARAMETERS, E.CONTRACT_ADDRESS AS EVENT_EMITTER FROM ETHEREUM.CORE.TRANSACTIONS T JOIN ETHEREUM.CORE.CALLS C ON T.TX_HASH = C.TX_HASH LEFT JOIN ETHEREUM.CORE.EVENTS E ON T.TX_HASH = E.TX_HASH WHERE T.TO_ADDRESS = LOWER('0XE3DF2CCEAC61B1AFA311372ECC5B40A3A6585A9E') AND ( (C.CALL_TYPE = 'CALL' AND C.FUNCTION_NAME = 'EXECTRANSACTION') OR E.EVENT_NAME IS NOT NULL ) ORDER BY T.BLOCK_NUMBER ASC, C.CALL_PATH;",
+      "rows_count": 0,
+      "result_size_mb": 0,
+      "result_size_bytes": 0,
+      "duration_ms": 22487
+    },
+    "detail": "All data displayed.",
+    "pagination": {
+      "current_page": 1
+    },
+    "columns": [
+      {
+        "name": "BLOCK_NUMBER",
+        "type": "numeric",
+        "size": null
+      },
+      {
+        "name": "BLOCK_TIMESTAMP",
+        "type": "datetime",
+        "size": null
+      },
+      {
+        "name": "TX_HASH",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "CALL_DATA",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "CALL_PATH",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "CALL_DEPTH",
+        "type": "numeric",
+        "size": null
+      },
+      {
+        "name": "CALL_TYPE",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "FROM_ADDRESS",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "TO_ADDRESS",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "FUNCTION_SIGNATURE",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "FUNCTION_NAME",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "ARGUMENTS",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "OUTPUTS",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "CALL_VALUE",
+        "type": "numeric",
+        "size": null
+      },
+      {
+        "name": "GAS_USED",
+        "type": "numeric",
+        "size": null
+      },
+      {
+        "name": "REVERTED",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "EVENT_NAME",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "EVENT_SIGNATURE",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "PARAMETERS",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "EVENT_TOPICS",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "LOG_DATA",
+        "type": "string",
+        "size": 16777216
+      },
+      {
+        "name": "RAW_PARAMETERS",
+        "type": "string",
+        "size": null
+      },
+      {
+        "name": "EVENT_EMITTER",
+        "type": "string",
+        "size": 16777216
+      }
+    ],
+    "rows": [],
+    "fetched_at": "2025-06-02T01:31:00.1374Z"
+  }
+}
